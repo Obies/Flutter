@@ -1,0 +1,10 @@
+flutter_native_splash:
+  android: true
+  ios: true
+  web: true
+
+  background_image: "assets/logos/splash_image.jpg"
+  #image: "assets/logos/splash_image_resize.jpg"
+
+  android_12:
+    image: "assets/logos/splash_image.jpg"
